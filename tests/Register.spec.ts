@@ -32,7 +32,9 @@ test.describe('Register Functionality', () => {
     await registerPage.enterpassword(userData.password);
     await registerPage.enterconfirmpassword(userData.password);
     await registerPage.clickregisterbtn();
+    await registerPage.pause();
     
+    //Geeta Test for RegisterTest Branch GitHub Push
 
 
     // Verify successful registration

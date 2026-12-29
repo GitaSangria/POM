@@ -3,7 +3,7 @@ import { HomePage } from '../Pages/HomePage';
 import { LoginPage } from '../Pages/LoginPage';
 // import { loginData } from '../Data/loginData';
 //import {readFileSync} from 'fs';
-import {  parse } from 'csv-parse/sync'
+import {  parse } from 'csv-parse/sync';
 import { readFileSync } from 'node:fs' ;
 
 //const loginData = JSON.parse(
@@ -11,7 +11,7 @@ import { readFileSync } from 'node:fs' ;
 //);
 
 //read csv file
-const csvData = readFileSync('data/loginData.csv','utf-8')
+const csvData = readFileSync('data/loginData.csv','utf-8');
 
 test.describe('Login Functionality', () => {
     for (const data of loginData){
